@@ -17,7 +17,7 @@ Each cell shows **baseline → with GIG-DFM** in percent (Tables 3, 6, and 8 of 
 | Backbone | Urb3DCD-V2 | HKCD | SLPCCD |
 | --- | ---: | ---: | ---: |
 | Siamese KPConv | 80.12 → 81.25 | 50.06 → 60.81 | 59.89 → 72.78 |
-| Encoder Fusion SiamKPConv | 85.19 → 85.82 | 61.60 → 66.28 | 78.95 → **83.41** |
+| Encoder Fusion SiamKPConv | 85.19 → 85.82 | 61.60 → 66.50 | 78.95 → **83.41** |
 | PGN3DCD | 86.51 → **88.52** | 67.76 → **69.31** | 72.18 → 74.22 |
 
 ### Effect of MSR-Stability on Urb3DCD-V2
